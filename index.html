@@ -3,21 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIFA World Cup 2026 — My Prediction</title>
-<meta property="og:title" content="FIFA World Cup 2026 — My Prediction">
-<meta property="og:description" content="See my full FIFA World Cup 2026 bracket predictions — all 32 picks, champion, and final. Built with shazmoghaddam.github.io/wc2026">
+<title>FIFA World Cup 2026 · My Prediction</title>
+<meta property="og:title" content="FIFA World Cup 2026 · My Prediction vs What Happened">
+<meta property="og:description" content="The full 2026 knockout bracket with real results, my pre-tournament prediction, and a chance to test your own picks. Spain are champions.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FIFA World Cup 2026 Predictor">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="FIFA World Cup 2026 — My Prediction">
-<meta name="twitter:description" content="My full FIFA World Cup 2026 bracket — 32 picks, champion pick, and final prediction.">
+<meta name="twitter:title" content="FIFA World Cup 2026 · My Prediction vs What Happened">
+<meta name="twitter:description" content="Real knockout results, my June prediction, and a chance to test your own picks.">
 <link rel="canonical" href="https://shazmoghaddam.github.io/wc2026">
 <meta property="og:url" content="https://shazmoghaddam.github.io/wc2026">
 <meta property="og:image" content="https://shazmoghaddam.github.io/wc2026/preview.png">
 <meta name="twitter:image" content="https://shazmoghaddam.github.io/wc2026/preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='8' fill='%231C39BB'/%3E%3Ctext x='60' y='82' text-anchor='middle' font-family='Arial Black,Impact,sans-serif' font-weight='900' font-size='72' letter-spacing='-4' fill='white' opacity='0.15'%3E26%3C/text%3E%3Cg transform='translate(60,56)' fill='%23c9a227'%3E%3Cellipse cx='0' cy='-36' rx='22' ry='8'/%3E%3Cpath d='M-22,-36 Q-28,-20 -20,-8 Q-12,4 0,8 Q12,4 20,-8 Q28,-20 22,-36 Z'/%3E%3Cpath d='M-22,-30 Q-38,-28 -38,-16 Q-38,-4 -24,-4' stroke='%23c9a227' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M22,-30 Q38,-28 38,-16 Q38,-4 24,-4' stroke='%23c9a227' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Crect x='-4' y='8' width='8' height='16' rx='2'/%3E%3Crect x='-14' y='24' width='28' height='6' rx='3'/%3E%3Crect x='-10' y='30' width='20' height='4' rx='2'/%3E%3C/g%3E%3C/svg%3E">
-<meta name="description" content="FIFA World Cup 2026 knockout stage table predictor — predict your Round of 32 winners before the group stage ends Jun 27">
+<meta name="description" content="FIFA World Cup 2026 knockout bracket with every real result from the Round of 32 to the final, plus a prediction game and a 188-question quiz.">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -383,10 +382,47 @@ html,body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans
 .print-opt.primary{background:var(--bg2);color:var(--tx);border-color:var(--bds);}
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(70px);background:var(--tx);color:var(--bg);border-radius:50px;padding:10px 22px;font-size:13px;font-weight:600;z-index:300;transition:transform .3s cubic-bezier(.4,0,.2,1),opacity .3s;opacity:0;pointer-events:none;box-shadow:0 4px 20px rgba(0,0,0,0.25);}
 .toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
-.site-footer{text-align:center;padding:32px 16px 32px;margin-top:40px;border-top:0.5px solid var(--bd);background:#ffd700;}
-.site-footer p{font-size:12px;color:#111;}
-.site-footer a{color:#111;text-decoration:none;font-weight:600;}
+/* Two-tone diagonal footer: Persian blue and trophy gold */
+.site-footer{margin-top:40px;padding:22px clamp(16px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;
+ background:linear-gradient(115deg,#1C39BB 0 52%,#ffd700 52% 100%);}
+.site-footer p{font-size:12px;line-height:1.5;}
+.site-footer p:first-child,.site-footer p:first-child a{color:#fff;}
+.site-footer p:last-child,.site-footer p:last-child a{color:#111;}
+.site-footer a{text-decoration:none;font-weight:600;}
 .site-footer a:hover{text-decoration:underline;}
+@media(max-width:700px){.site-footer{flex-direction:column;text-align:center;padding:20px 16px 88px;background:linear-gradient(172deg,#1C39BB 0 46%,#ffd700 46% 100%);}}
+
+/* ── Results mode ── */
+body.mode-results .prog-row{display:none;}
+.tr.static{cursor:default;}
+.tscore{font-size:12px;font-weight:800;color:var(--tx2);min-width:18px;}
+.tr.winner .tscore{color:var(--blut);}
+.mnote{font-size:9px;color:var(--tx3);padding:3px 8px 5px;border-top:0.5px solid var(--bd);letter-spacing:.01em;}
+.mob-mode{display:none!important;}
+@media(max-width:700px){.mob-mode{display:flex!important;margin-bottom:10px;}.mob-mode .vtbtn{flex:1;height:32px;font-size:12px;}}
+
+/* ── Results tab ── */
+.podium{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 8px;font-size:11px;color:var(--tx3);}
+.podium em{font-style:normal;margin-right:10px;}
+.rchip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:50px;font-size:11.5px;font-weight:600;background:var(--bg2);border:0.5px solid var(--bd);color:var(--tx);}
+.rchip.hit{background:#e6f6ec;border-color:#38a169;color:#1d5b35;}
+.rchip.miss{background:var(--bg2);color:var(--tx3);text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25);}
+@media(prefers-color-scheme:dark){.rchip.hit{background:#12321f;border-color:#2f855a;color:#9ae6b4;}.rchip.miss{text-decoration-color:rgba(255,255,255,.25);}}
+.rcard{background:var(--bg);border-radius:var(--rl);box-shadow:var(--sc);padding:16px 18px;margin-top:16px;}
+.rcard-empty{font-size:12.5px;color:var(--tx2);text-align:center;padding:22px 18px;}
+.rcard-hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px;}
+.rcard-title{font-size:15px;font-weight:700;color:var(--tx);}
+.rcard-sub{font-size:11px;color:var(--tx3);margin-top:2px;}
+.rcard-score{text-align:right;font-size:13px;color:var(--tx2);white-space:nowrap;}
+.rcard-score b{font-size:24px;color:var(--persian);}
+.rcard-score span{display:block;font-size:10px;color:var(--tx3);}
+@media(prefers-color-scheme:dark){.rcard-score b{color:#8fa4ff;}}
+.rrow{display:flex;gap:12px;padding:9px 0;border-top:0.5px solid var(--bd);align-items:flex-start;}
+.rrow-lbl{width:110px;flex-shrink:0;font-size:11px;font-weight:700;color:var(--tx2);text-transform:uppercase;letter-spacing:.04em;}
+.rrow-lbl span{display:block;font-weight:500;text-transform:none;letter-spacing:0;color:var(--tx3);margin-top:2px;}
+.rrow-teams{display:flex;flex-wrap:wrap;gap:5px;}
+.rfoot{font-size:11px;color:var(--tx3);line-height:1.6;margin-top:14px;text-align:center;}
+@media(max-width:560px){.rrow{flex-direction:column;gap:6px;}.rrow-lbl{width:auto;}.rrow-lbl span{display:inline;margin-left:6px;}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
 .quiz-wrap{max-width:680px;margin:0 auto;padding:1.5rem 0 3rem;}
 .quiz-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:10px;}
@@ -775,9 +811,13 @@ html,body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans
 <div class="tabs">
  <button class="tab active" onclick="showTab('bracket')" aria-label="Table view">Table</button>
  <button class="tab" onclick="showTab('groups')" aria-label="Groups view">Groups</button>
- <button class="tab" onclick="showTab('champion')" aria-label="My Champion view">My Champion</button>
+ <button class="tab" onclick="showTab('champion')" aria-label="Results and how the picks did">Results</button>
  <button class="tab" onclick="showTab('quiz')" aria-label="Halftime Quiz">Halftime Quiz</button>
  <div class="tacts">
+  <div class="view-toggle" title="Show real results or make your own picks">
+    <button class="vtbtn active" data-mode="results" onclick="setBrkMode('results')" aria-pressed="true">Results</button>
+    <button class="vtbtn" data-mode="picks" onclick="setBrkMode('picks')" aria-pressed="false">Your picks</button>
+  </div>
   <div class="view-toggle" id="view-toggle" title="Switch bracket layout">
     <button class="vtbtn active" id="vt-full" onclick="setBrkView('full')" aria-label="Full bracket view">Full</button>
     <button class="vtbtn" id="vt-split" onclick="setBrkView('split')" aria-label="Split bracket view">Split</button>
@@ -792,9 +832,11 @@ html,body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans
  <div class="prog-lbl" id="plbl">0 / 32 picks made</div>
  </div>
  
- <div style="background:var(--bg);border-radius:var(--rm);border-left:3px solid var(--blua);padding:10px 14px;margin-bottom:12px;font-size:11.5px;color:var(--tx2);line-height:1.5;">
-    <strong style="color:var(--tx)">Predicted line-up</strong> — These are predicted Round of 32 matchups based on group favourites. Actual teams confirmed after group stage ends Jun 27.
-  </div>
+ <div class="view-toggle mob-mode" title="Show real results or make your own picks">
+    <button class="vtbtn active" data-mode="results" onclick="setBrkMode('results')" aria-pressed="true">Results</button>
+    <button class="vtbtn" data-mode="picks" onclick="setBrkMode('picks')" aria-pressed="false">Your picks</button>
+ </div>
+ <div id="mode-note" style="background:var(--bg);border-radius:var(--rm);border-left:3px solid var(--blua);padding:10px 14px;margin-bottom:12px;font-size:11.5px;color:var(--tx2);line-height:1.5;"></div>
  <div class="brk-out" id="brk-out"></div>
  <div id="brk-split-wrap">
    <div class="brk-half" id="brk-left">
@@ -814,23 +856,17 @@ html,body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans
  <div class="ggrid" id="ggrid"></div>
 </div>
 
-<!-- Champion tab -->
+<!-- Results tab -->
 <div id="tab-champion" style="display:none">
  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
- <div style="font-size:11px;color:var(--tx3);">Tournament starts Jun 28, 2026 · Compare your picks with real results below</div>
+ <div style="font-size:11px;color:var(--tx3);">Tournament finished 19 July 2026 · 104 matches across Canada, Mexico and the USA</div>
  <div style="display:flex;gap:6px;">
- <button class="abtn" id="view-predicted" onclick="setChampView('predicted')" aria-label="View my predictions" style="font-size:11px;">My Predictions</button>
- <button class="abtn" id="view-actual" onclick="setChampView('actual')" aria-label="View real results" style="font-size:11px;">Real Results</button>
+ <button class="abtn" id="view-actual" onclick="setChampView('actual')" aria-label="How it turned out" style="font-size:11px;">How it turned out</button>
+ <button class="abtn" id="view-predicted" onclick="setChampView('predicted')" aria-label="Your prediction journey" style="font-size:11px;">Your journey</button>
  </div>
  </div>
- <div id="chtab"></div>
- <div id="actual-tab" style="display:none">
- <div id="real-results-content" style="max-width:560px;margin:0 auto;padding:1rem;background:var(--bg);border-radius:var(--rl);box-shadow:var(--sc);text-align:center;">
- <div style="font-size:32px;margin-bottom:12px;"></div>
- <div style="font-size:14px;font-weight:600;color:var(--tx);margin-bottom:6px;">Real results coming soon</div>
- <div style="font-size:12px;color:var(--tx2);">The knockout stage begins Jun 28, 2026. Once matches are played, you'll be able to compare your predictions with what actually happened and see your score.</div>
- </div>
- </div>
+ <div id="chtab" style="display:none"></div>
+ <div id="actual-tab"></div>
 </div>
 
 <!-- Halftime Quiz tab -->
@@ -912,8 +948,8 @@ html,body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans
 <button class="back-top" id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
 
 <footer class="site-footer">
- <p>Data source: <a href="https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026" target="_blank" rel="noopener">Official FIFA World Cup 2026 website</a></p>
- <p style="margin-top:6px;">Created by <a href="https://shazmoghaddam.github.io/" target="_blank" rel="noopener">Shaz Moghaddam</a> · London</p>
+ <p>Fixtures: <a href="https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026" target="_blank" rel="noopener">FIFA World Cup 2026</a> · Results checked against ESPN, NPR and ITV reports</p>
+ <p>Created by <a href="https://shazmoghaddam.github.io/" target="_blank" rel="noopener">Shaz Moghaddam</a> · London · <a href="https://www.linkedin.com/in/shazmoghaddam/" target="_blank" rel="noopener">LinkedIn</a></p>
 </footer>
 
 <script>
@@ -921,23 +957,25 @@ const LOGO='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMj
 
 let currentTz='ET';
 const TZ_OFFSETS={ET:0,BST:5,CET:6,LOCAL:null};
+/* Match slots follow the real 2026 knockout tree, so each pair of
+   Round of 32 games feeds the Round of 16 game beside it.         */
 const SCHED_ET={
   L:{
     0:[
       {d:'Jun 28',h:15,m:0,v:'SoFi Stadium',c:'Inglewood, CA'},
-      {d:'Jun 29',h:13,m:0,v:'NRG Stadium',c:'Houston, TX'},
-      {d:'Jun 29',h:16,m:30,v:'Gillette Stadium',c:'Foxborough, MA'},
       {d:'Jun 29',h:21,m:0,v:'Estadio BBVA',c:'Monterrey, MEX'},
-      {d:'Jun 30',h:13,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
+      {d:'Jun 29',h:16,m:30,v:'Gillette Stadium',c:'Foxborough, MA'},
       {d:'Jun 30',h:17,m:0,v:'MetLife Stadium',c:'East Rutherford, NJ'},
-      {d:'Jun 30',h:21,m:0,v:'Estadio Azteca',c:'Mexico City, MEX'},
-      {d:'Jul 1',h:12,m:0,v:'Mercedes-Benz Std',c:'Atlanta, GA'},
+      {d:'Jul 2',h:19,m:0,v:'BMO Field',c:'Toronto, CAN'},
+      {d:'Jul 2',h:15,m:0,v:'SoFi Stadium',c:'Inglewood, CA'},
+      {d:'Jul 1',h:20,m:0,v:"Levi's Stadium",c:'Santa Clara, CA'},
+      {d:'Jul 1',h:16,m:0,v:'Lumen Field',c:'Seattle, WA'},
     ],
     1:[
       {d:'Jul 4',h:13,m:0,v:'NRG Stadium',c:'Houston, TX'},
       {d:'Jul 4',h:17,m:0,v:'Lincoln Financial',c:'Philadelphia, PA'},
-      {d:'Jul 5',h:16,m:0,v:'MetLife Stadium',c:'East Rutherford, NJ'},
-      {d:'Jul 5',h:20,m:0,v:'Estadio Azteca',c:'Mexico City, MEX'},
+      {d:'Jul 6',h:15,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
+      {d:'Jul 6',h:20,m:0,v:'Lumen Field',c:'Seattle, WA'},
     ],
     2:[
       {d:'Jul 9',h:16,m:0,v:'Gillette Stadium',c:'Foxborough, MA'},
@@ -949,18 +987,18 @@ const SCHED_ET={
   },
   R:{
     0:[
-      {d:'Jul 1',h:16,m:0,v:'Lumen Field',c:'Seattle, WA'},
-      {d:'Jul 1',h:20,m:0,v:"Levi's Stadium",c:'Santa Clara, CA'},
-      {d:'Jul 2',h:15,m:0,v:'SoFi Stadium',c:'Inglewood, CA'},
-      {d:'Jul 2',h:19,m:0,v:'BMO Field',c:'Toronto, CAN'},
-      {d:'Jul 2',h:23,m:0,v:'BC Place',c:'Vancouver, CAN'},
-      {d:'Jul 3',h:14,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
+      {d:'Jun 29',h:13,m:0,v:'NRG Stadium',c:'Houston, TX'},
+      {d:'Jun 30',h:13,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
+      {d:'Jun 30',h:21,m:0,v:'Estadio Azteca',c:'Mexico City, MEX'},
+      {d:'Jul 1',h:12,m:0,v:'Mercedes-Benz Std',c:'Atlanta, GA'},
       {d:'Jul 3',h:18,m:0,v:'Hard Rock Stadium',c:'Miami, FL'},
+      {d:'Jul 3',h:14,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
+      {d:'Jul 2',h:23,m:0,v:'BC Place',c:'Vancouver, CAN'},
       {d:'Jul 3',h:21,m:30,v:'Arrowhead Stadium',c:'Kansas City, MO'},
     ],
     1:[
-      {d:'Jul 6',h:15,m:0,v:'AT&T Stadium',c:'Arlington, TX'},
-      {d:'Jul 6',h:20,m:0,v:'Lumen Field',c:'Seattle, WA'},
+      {d:'Jul 5',h:16,m:0,v:'MetLife Stadium',c:'East Rutherford, NJ'},
+      {d:'Jul 5',h:20,m:0,v:'Estadio Azteca',c:'Mexico City, MEX'},
       {d:'Jul 7',h:12,m:0,v:'Mercedes-Benz Std',c:'Atlanta, GA'},
       {d:'Jul 7',h:16,m:0,v:'BC Place',c:'Vancouver, CAN'},
     ],
@@ -976,28 +1014,28 @@ const SCHED_ET={
   T:{d:'Jul 18',h:17,m:0,v:'Hard Rock Stadium',c:'Miami, FL'},
 };
 
-function fmtTime(h,m,tz){
- let oh=h,om=m;
- if(tz==='LOCAL'){
- const etDate=new Date();
- etDate.setUTCHours(h+4,m,0,0);
- oh=etDate.getHours(); om=etDate.getMinutes();
- const ap=oh>=12?'PM':'AM'; oh=oh%12||12;
- return `${oh}${om?':'+String(om).padStart(2,'0'):''}${ap} local`;
- }
- const offset=TZ_OFFSETS[tz]||0;
- oh=(h+offset)%24;
- const ap=oh>=12?'PM':'AM'; oh=oh%12||12;
- const label=tz==='ET'?'ET':tz==='BST'?'BST':'CET';
- return `${oh}${om?':'+String(om).padStart(2,'0'):''}:00 ${label}`;
+/* Kick-off times are stored in US Eastern time (UTC-4 in summer 2026).
+   Each one is turned into a real instant, then shown in the chosen zone,
+   so late games correctly roll over to the next day in BST and CET.   */
+const TZ_IDS={ET:'America/New_York',BST:'Europe/London',CET:'Europe/Paris',LOCAL:undefined};
+const TZ_LABEL={ET:'ET',BST:'BST',CET:'CET',LOCAL:'local'};
+function kickoff(b,tz){
+ const mon={Jun:5,Jul:6}[b.d.split(' ')[0]],day=+b.d.split(' ')[1];
+ const when=new Date(Date.UTC(2026,mon,day,b.h+4,b.m));
+ const zone=TZ_IDS[tz];
+ const d=new Intl.DateTimeFormat('en-GB',{timeZone:zone,month:'short',day:'numeric'}).formatToParts(when);
+ const date=d.find(x=>x.type==='month').value+' '+d.find(x=>x.type==='day').value;
+ const tp=new Intl.DateTimeFormat('en-US',{timeZone:zone,hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(when);
+ const hh=tp.find(x=>x.type==='hour').value,mm=tp.find(x=>x.type==='minute').value;
+ const ap=(tp.find(x=>x.type==='dayPeriod')||{value:''}).value.toUpperCase();
+ return{d:date,t:`${hh}${mm==='00'?'':':'+mm}${ap} ${TZ_LABEL[tz]}`};
 }
-
 function getSched(side,round,idx){
- const base=SCHED_ET[side][round][idx];
- return{d:base.d, t:fmtTime(base.h,base.m,currentTz), v:base.v, c:base.c};
+ const b=SCHED_ET[side][round][idx];const k=kickoff(b,currentTz);
+ return{d:k.d,t:k.t,v:b.v,c:b.c};
 }
-function getSchedF(){const b=SCHED_ET.F;return{d:b.d,t:fmtTime(b.h,b.m,currentTz),v:b.v,c:b.c};}
-function getSchedT(){const b=SCHED_ET.T;return{d:b.d,t:fmtTime(b.h,b.m,currentTz),v:b.v,c:b.c};}
+function getSchedF(){const b=SCHED_ET.F,k=kickoff(b,currentTz);return{d:k.d,t:k.t,v:b.v,c:b.c};}
+function getSchedT(){const b=SCHED_ET.T,k=kickoff(b,currentTz);return{d:k.d,t:k.t,v:b.v,c:b.c};}
 
 function setTz(tz){
  currentTz=tz;
@@ -1009,26 +1047,92 @@ function setTz(tz){
  toast('Times shown in '+tz);
 }
 
+/* ── THE REAL ROUND OF 32 ────────────────────────────────────────────
+   Confirmed after the group stage. The June 2026 version used a
+   predicted line-up that listed some teams twice; this replaces it.  */
+const FLAG={'South Africa':'🇿🇦','Canada':'🇨🇦','Netherlands':'🇳🇱','Morocco':'🇲🇦','Germany':'🇩🇪','Paraguay':'🇵🇾',
+ 'France':'🇫🇷','Sweden':'🇸🇪','Portugal':'🇵🇹','Croatia':'🇭🇷','Spain':'🇪🇸','Austria':'🇦🇹','USA':'🇺🇸',
+ 'Bosnia & Herz.':'🇧🇦','Belgium':'🇧🇪','Senegal':'🇸🇳','Brazil':'🇧🇷','Japan':'🇯🇵','Ivory Coast':'🇨🇮','Norway':'🇳🇴',
+ 'Mexico':'🇲🇽','Ecuador':'🇪🇨','England':'🏴󠁧󠁢󠁥󠁮󠁧󠁿','DR Congo':'🇨🇩','Argentina':'🇦🇷','Cape Verde':'🇨🇻',
+ 'Australia':'🇦🇺','Egypt':'🇪🇬','Switzerland':'🇨🇭','Algeria':'🇩🇿','Colombia':'🇨🇴','Ghana':'🇬🇭',
+ 'Czechia':'🇨🇿','Iran':'🇮🇷'};
+const T=n=>({f:FLAG[n]||'🏳️',n});
 const L32=[
- [{f:'🇨🇦',n:'Canada',g:1.6},{f:'🇲🇽',n:'Mexico',g:1.5}],
- [{f:'🇧🇷',n:'Brazil',g:2.0},{f:'🇸🇪',n:'Sweden',g:0.8}],
- [{f:'🇩🇪',n:'Germany',g:1.8},{f:'🇸🇦',n:'Saudi Arabia',g:0.7}],
- [{f:'🇳🇱',n:'Netherlands',g:1.6},{f:'🇲🇦',n:'Morocco',g:0.9}],
- [{f:'🇩🇪',n:'Germany',g:1.5},{f:'🇫🇷',n:'France',g:1.4}],
- [{f:'🇫🇷',n:'France',g:1.9},{f:'🇮🇶',n:'Iraq',g:0.5}],
- [{f:'🇲🇽',n:'Mexico',g:1.7},{f:'🇨🇿',n:'Czechia',g:0.7}],
- [{f:'🏴󠁧󠁢󠁥󠁮󠁧󠁿',n:'England',g:1.8},{f:'🇭🇷',n:'Croatia',g:0.9}],
+ [T('South Africa'),T('Canada')],[T('Netherlands'),T('Morocco')],
+ [T('Germany'),T('Paraguay')],[T('France'),T('Sweden')],
+ [T('Portugal'),T('Croatia')],[T('Spain'),T('Austria')],
+ [T('USA'),T('Bosnia & Herz.')],[T('Belgium'),T('Senegal')],
 ];
 const R32=[
- [{f:'🇧🇪',n:'Belgium',g:1.5},{f:'🇳🇿',n:'New Zealand',g:0.5}],
- [{f:'🇺🇸',n:'USA',g:1.4},{f:'🇦🇺',n:'Australia',g:0.7}],
- [{f:'🇪🇸',n:'Spain',g:2.0},{f:'🇦🇷',n:'Argentina',g:1.8}],
- [{f:'🇵🇹',n:'Portugal',g:1.7},{f:'🏴󠁧󠁢󠁥󠁮󠁧󠁿',n:'England',g:1.5}],
- [{f:'🇨🇦',n:'Canada',g:1.6},{f:'🇧🇪',n:'Belgium',g:1.2}],
- [{f:'🇺🇸',n:'USA',g:1.3},{f:'🇮🇷',n:'Iran',g:0.9}],
- [{f:'🇦🇷',n:'Argentina',g:1.9},{f:'🇺🇾',n:'Uruguay',g:1.0}],
- [{f:'🇵🇹',n:'Portugal',g:1.6},{f:'🇨🇴',n:'Colombia',g:1.0}],
+ [T('Brazil'),T('Japan')],[T('Ivory Coast'),T('Norway')],
+ [T('Mexico'),T('Ecuador')],[T('England'),T('DR Congo')],
+ [T('Argentina'),T('Cape Verde')],[T('Australia'),T('Egypt')],
+ [T('Switzerland'),T('Algeria')],[T('Colombia'),T('Ghana')],
 ];
+
+/* ── WHAT ACTUALLY HAPPENED ────────────────────────────────────────────
+   Each result: [goals top team, goals bottom team, winner index (0|1),
+   optional note]. Same slot order as the bracket above.             */
+const RES={
+ L:{
+  0:[[0,1,1],[1,1,1,'Morocco won 3–2 on pens'],[1,1,1,'Paraguay won 4–3 on pens'],[3,0,0],[2,1,0],[3,0,0],[2,0,0],[3,2,0]],
+  1:[[0,3,1],[0,1,1],[0,1,1],[1,4,1]],
+  2:[[0,2,1],[2,1,0]],
+  3:[[0,2,1]],
+ },
+ R:{
+  0:[[2,1,0],[1,2,1],[2,0,0],[2,1,0],[3,2,0,'After extra time'],[1,1,1,'Egypt won 4–2 on pens'],[2,0,0],[1,0,0]],
+  1:[[1,2,1],[2,3,1],[3,2,0],[0,0,0,'Switzerland won 4–3 on pens']],
+  2:[[1,2,1],[3,1,0]],
+  3:[[1,2,1]],
+ },
+ F:[1,0,0,'After extra time'],   // Spain 1–0 Argentina
+ T:[4,6,1],                       // France 4–6 England
+};
+function resTeams(side,round,match){
+ if(round===0)return side==='L'?L32[match]:R32[match];
+ const w=(r,m)=>{const[a,b]=resTeams(side,r,m);return RES[side][r][m][2]===0?a:b;};
+ return[w(round-1,match*2),w(round-1,match*2+1)];
+}
+function resWinner(side,round,match){const t=resTeams(side,round,match);return t[RES[side][round][match][2]];}
+function resLoser(side,round,match){const t=resTeams(side,round,match);return t[1-RES[side][round][match][2]];}
+/* Teams that reached each stage in real life */
+function actualStages(){
+ const r16=[],qf=[],sf=[];
+ ['L','R'].forEach(s=>{for(let m=0;m<8;m++)r16.push(resWinner(s,0,m).n);for(let m=0;m<4;m++)qf.push(resWinner(s,1,m).n);for(let m=0;m<2;m++)sf.push(resWinner(s,2,m).n);});
+ const fin=[resWinner('L',3,0).n,resWinner('R',3,0).n];
+ const champ=fin[RES.F[2]];
+ const thirdPair=[resLoser('L',3,0).n,resLoser('R',3,0).n];
+ return{r16,qf,sf,fin,champ,third:thirdPair[RES.T[2]],fourth:thirdPair[1-RES.T[2]],runnerUp:fin[1-RES.F[2]]};
+}
+
+/* ── SHAZ'S ORIGINAL PREDICTION (exported 9 June 2026) ─────────────────
+   Taken from the PNG saved before the tournament. It was made on the
+   old predicted line-up, so it's scored by which teams reached each
+   stage rather than match by match.                                   */
+const SHAZ_PICKS={
+ date:'9 June 2026',
+ r16:['Mexico','Brazil','Germany','Netherlands','France','Czechia','England','Belgium','USA','Spain','Portugal','Iran','Argentina'],
+ qf:['Brazil','Germany','France','England','Belgium','Spain','Argentina'],
+ sf:['Germany','France','Spain','Argentina'],
+ fin:['Germany','Argentina'],
+ champ:'Germany',third:'France',
+};
+/* Stage lists from the visitor's own picks on the real line-up */
+function picksStages(){
+ const r16=[],qf=[],sf=[],fin=[];
+ ['L','R'].forEach(s=>{for(let m=0;m<8;m++)if(picks[s][0][m])r16.push(picks[s][0][m].n);for(let m=0;m<4;m++)if(picks[s][1][m])qf.push(picks[s][1][m].n);for(let m=0;m<2;m++)if(picks[s][2][m])sf.push(picks[s][2][m].n);if(picks[s][3][0])fin.push(picks[s][3][0].n);});
+ return{r16,qf,sf,fin,champ:picks.F?picks.F.n:null,third:picks.T?picks.T.n:null};
+}
+function scoreStages(p){
+ const a=actualStages(),u=x=>[...new Set(x)];
+ const row=(label,mine,real,slots)=>({label,hit:u(mine).filter(n=>real.includes(n)),miss:u(mine).filter(n=>!real.includes(n)),slots,made:mine.length});
+ return[
+  row('Round of 16',p.r16,a.r16,16),row('Quarter-finals',p.qf,a.qf,8),row('Semi-finals',p.sf,a.sf,4),row('Final',p.fin,a.fin,2),
+  row('Champion',p.champ?[p.champ]:[],[a.champ],1),row('3rd place',p.third?[p.third]:[],[a.third],1),
+ ];
+}
+
 const GROUPS={
  A:[{f:'🇲🇽',n:'Mexico'},{f:'🇿🇦',n:'South Africa'},{f:'🇰🇷',n:'South Korea'},{f:'🇨🇿',n:'Czechia'}],
  B:[{f:'🇨🇦',n:'Canada'},{f:'🇨🇭',n:'Switzerland'},{f:'🇶🇦',n:'Qatar'},{f:'🇧🇦',n:'Bosnia & Herz.'}],
@@ -1050,21 +1154,43 @@ let profile={name:'',country:'',cflag:''};
 let undoStack=[];
 let resetPending=false;
 
+/* v9: the line-up changed from predicted to real, so picks saved by
+   v8 no longer fit the bracket and are left behind on purpose.     */
+const STORE_KEY='wc2026v9';
 function save(){
- try{localStorage.setItem('wc2026v8',JSON.stringify({picks,tz:currentTz}));}catch(e){}
+ try{localStorage.setItem(STORE_KEY,JSON.stringify({picks,tz:currentTz}));}catch(e){}
 }
 function load(){
  try{
-  const r=localStorage.getItem('wc2026v8');
+  const r=localStorage.getItem(STORE_KEY);
   if(r){
    const d=JSON.parse(r);
    picks=d.picks||picks;
    // Restore TZ preference but NOT name/country — user enters these fresh each session
    if(d.tz)currentTz=d.tz;
-   // Strip stale profile from storage if present from older saves
-   if(d.profile){delete d.profile;localStorage.setItem('wc2026v8',JSON.stringify(d));}
   }
  }catch(e){}
+ validatePicks();
+}
+/* Drop any pick that can't happen in the current bracket (old saves,
+   old share links made on the predicted line-up).                 */
+function validatePicks(){
+ ['L','R'].forEach(s=>{[0,1,2,3].forEach(r=>{const cnt=[8,4,2,1][r];for(let m=0;m<cnt;m++){const p=picks[s][r][m];if(!p)continue;
+  const[a,b]=getTeams(s,r,m);if(!((a&&a.n===p.n)||(b&&b.n===p.n)))delete picks[s][r][m];}});});
+ const fin=[picks.L[3][0],picks.R[3][0]].filter(Boolean).map(t=>t.n);
+ if(picks.F&&!fin.includes(picks.F.n))picks.F=null;
+}
+/* Bracket mode: 'results' shows what happened, 'picks' lets you play */
+let brkMode=(()=>{try{return localStorage.getItem('brkMode')||'results';}catch(e){return 'results';}})();
+function setBrkMode(m){
+ brkMode=m;try{localStorage.setItem('brkMode',m);}catch(e){}
+ document.querySelectorAll('[data-mode]').forEach(b=>{const on=b.dataset.mode===m;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
+ document.body.classList.toggle('mode-results',m==='results');
+ const note=document.getElementById('mode-note');
+ if(note)note.innerHTML=m==='results'
+  ?'<strong style="color:var(--tx)">Final results</strong> · Spain are world champions, beating Argentina 1–0 after extra time on 19 July. Switch to <strong>Your picks</strong> to test whether you could have called it.'
+  :'<strong style="color:var(--tx)">Your picks</strong> · This is the real Round of 32. Pick your winners, then open the <strong>Results</strong> tab to see how you would have done.';
+ render();
 }
 
 function pushUndo(){
@@ -1095,6 +1221,9 @@ function tick(){
 const COUNTRIES_SORTED=[...COUNTRIES].sort((a,b)=>a[1].localeCompare(b[1]));
 function populateCountries(){
  const sel=document.getElementById('ucountry');
+ // Empty first option, so no country is chosen until the user picks one.
+ // Without it the hidden select defaulted to Afghanistan on any click.
+ const none=document.createElement('option');none.value='';none.textContent='';sel.appendChild(none);
  COUNTRIES_SORTED.forEach(([f,n])=>{
   const o=document.createElement('option');o.value=n;o.textContent=f+' '+n;sel.appendChild(o);
  });
@@ -1278,14 +1407,24 @@ function makeMeta(sc){
  const v=document.createElement('div');v.className='mmeta-venue';v.textContent=sc.v+' — '+sc.c;v.title=sc.v+' — '+sc.c;
  d.appendChild(dt);d.appendChild(v);return d;
 }
-function makeRow(t,isW,fn){
+function makeRow(t,isW,fn,score){
  const r=document.createElement('div');
- r.className='tr'+(t?'':' tbd')+(isW?' winner':'');
- if(t){r.innerHTML=`<span class="tf">${t.f}</span><span class="tn">${t.n}</span><span class="tg">${t.g}</span>`;r.onclick=fn;}
+ r.className='tr'+(t?'':' tbd')+(isW?' winner':'')+(fn?'':' static');
+ const right=score!=null?`<span class="tg tscore">${score}</span>`:(t&&t.g!=null?`<span class="tg">${t.g}</span>`:'');
+ if(t){r.innerHTML=`<span class="tf">${t.f}</span><span class="tn">${t.n}</span>${right}`;if(fn)r.onclick=fn;}
  else{r.innerHTML=`<span class="tf" style="opacity:.15">·</span><span class="tn" style="color:var(--tx3)">TBD</span>`;}
  return r;
 }
 function makeCard(side,round,match){
+ if(brkMode==='results'){
+  const[a,b]=resTeams(side,round,match),res=RES[side][round][match];
+  const c=document.createElement('div');c.className='mc mc-res';
+  c.appendChild(makeMeta(getSched(side,round,match)));
+  c.appendChild(makeRow(a,res[2]===0,null,res[0]));
+  c.appendChild(makeRow(b,res[2]===1,null,res[1]));
+  if(res[3]){const n=document.createElement('div');n.className='mnote';n.textContent=res[3];c.appendChild(n);}
+  return c;
+ }
  const[t0,t1]=getTeams(side,round,match);
  const w=picks[side][round][match];
  const sc=SCHED_ET[side][round]?getSched(side,round,match):null;
@@ -1332,7 +1471,28 @@ function makeRW(lbl,side,round,count){
  w.appendChild(l);w.appendChild(makeRound(side,round,count));return w;
 }
 
+function makeCenterResults(){
+ const fs=getSchedF(),ts=getSchedT();
+ const fin=[resWinner('L',3,0),resWinner('R',3,0)],thr=[resLoser('L',3,0),resLoser('R',3,0)];
+ const col=document.createElement('div');col.className='ccol';
+ const lbl=document.createElement('div');lbl.className='clbl';lbl.textContent='Final';col.appendChild(lbl);
+ const box=document.createElement('div');box.className='cbox';
+ box.appendChild(makeMeta(fs));
+ const ch=document.createElement('div');ch.className='mmeta';ch.innerHTML='<div class="mmeta-dt" style="color:var(--gold)">Champions</div>';box.appendChild(ch);
+ box.appendChild(makeRow(fin[0],RES.F[2]===0,null,RES.F[0]));
+ box.appendChild(makeRow(fin[1],RES.F[2]===1,null,RES.F[1]));
+ const n=document.createElement('div');n.className='mnote';n.textContent=RES.F[3];box.appendChild(n);
+ col.appendChild(box);
+ const tb=document.createElement('div');tb.className='tbox';
+ tb.appendChild(makeMeta(ts));
+ const tl=document.createElement('div');tl.className='mmeta';tl.innerHTML='<div class="mmeta-dt">3rd place play-off</div>';tb.appendChild(tl);
+ tb.appendChild(makeRow(thr[0],RES.T[2]===0,null,RES.T[0]));
+ tb.appendChild(makeRow(thr[1],RES.T[2]===1,null,RES.T[1]));
+ const pad=document.createElement('div');pad.style.height='6px';tb.appendChild(pad);
+ col.appendChild(tb);return col;
+}
 function makeCenter(){
+ if(brkMode==='results')return makeCenterResults();
  const lSF=picks.L[3][0],rSF=picks.R[3][0],champ=picks.F;
  const fs=getSchedF();
  const ts=getSchedT();
@@ -1545,7 +1705,7 @@ function populateSplitPanels(){
 }
 
 function render(){
-  renderBrk();updateProg();renderCT();renderGroups();syncUndoBtn();
+  renderBrk();updateProg();renderCT();renderActual();renderGroups();syncUndoBtn();
   // Keep split panels in sync if split view is active
   setTimeout(refreshSplitIfActive, 80);
 }
@@ -1666,6 +1826,35 @@ function renderCT(){
  html+='</div>';el.innerHTML=html;
 }
 
+function renderActual(){
+ const el=document.getElementById('actual-tab');if(!el)return;
+ const a=actualStages();
+ const fl=n=>FLAG[n]||'';
+ const chip=(n,cls)=>`<span class="rchip ${cls||''}"><span>${fl(n)}</span>${n}</span>`;
+ const card=(title,sub,p)=>{
+  const rows=scoreStages(p);
+  const counted=rows.filter(r=>r.made);
+  if(!counted.length)return'';
+  const hits=counted.reduce((t,r)=>t+r.hit.length,0),slots=counted.reduce((t,r)=>t+r.slots,0);
+  let h=`<div class="rcard"><div class="rcard-hdr"><div><div class="rcard-title">${title}</div><div class="rcard-sub">${sub}</div></div><div class="rcard-score"><b>${hits}</b>/${slots}<span>teams in the right stage</span></div></div>`;
+  rows.forEach(r=>{if(!r.made)return;
+   h+=`<div class="rrow"><div class="rrow-lbl">${r.label}<span>${r.hit.length} / ${r.slots}</span></div><div class="rrow-teams">${r.hit.map(n=>chip(n,'hit')).join('')}${r.miss.map(n=>chip(n,'miss')).join('')}</div></div>`;});
+  return h+'</div>';
+ };
+ let h=`<div class="ct-wrap">
+ <div class="ct-hero">
+  <div class="bflag">${fl(a.champ)}</div>
+  <div class="ctitle">${a.champ}</div>
+  <div class="cby">2026 world champions · beat ${a.runnerUp} 1–0 after extra time · MetLife Stadium, 19 July</div>
+  <div class="podium">${chip(a.runnerUp)}<em>Runners-up</em>${chip(a.third)}<em>Third</em>${chip(a.fourth)}<em>Fourth</em></div>
+ </div>`;
+ h+=card('Shaz’s prediction',`Made on ${SHAZ_PICKS.date}, before the group stage ended`,SHAZ_PICKS);
+ const mine=picksStages();
+ const mineCard=card('Your picks','Made on the real line-up in the Table tab',mine);
+ h+=mineCard||`<div class="rcard rcard-empty">Switch the Table to <strong>Your picks</strong> and fill in the bracket to see how you would have scored.</div>`;
+ h+=`<p class="rfoot">Green teams reached that stage, grey ones didn’t. Shaz’s June picks were made on an early predicted line-up, so they’re scored by which teams reached each stage, not match by match.</p></div>`;
+ el.innerHTML=h;
+}
 function setChampView(v){
  document.getElementById('chtab').style.display=v==='predicted'?'':'none';
  document.getElementById('actual-tab').style.display=v==='actual'?'':'none';
@@ -2154,62 +2343,6 @@ document.addEventListener('keydown',e=>{
 });
 
 
-// ── REAL RESULTS ─────────────────────────────────────────────────────────────
-async function fetchRealResults(){
-  const el=document.getElementById('real-results-content');
-  if(!el)return;
-  el.innerHTML='<div style="text-align:center;padding:2rem;font-size:13px;color:var(--tx2);">Fetching results…</div>';
-  try{
-    // Note: football-data.org requires a free API key from football-data.org/client/register
-    const token='';
-    if(!token){
-      el.innerHTML=renderNoResults('Real results will be available once the knockout stage begins Jun 28. <br><br>To enable live scores, register for a free API key at <a href="https://www.football-data.org/client/register" target="_blank" style="color:var(--blua)">football-data.org</a> and add it to the source.');
-      return;
-    }
-    const res=await fetch('https://api.football-data.org/v4/competitions/WC/matches?stage=KNOCKOUT',{
-      headers:{'X-Auth-Token':token}
-    });
-    if(!res.ok)throw new Error('API unavailable ('+res.status+')');
-    const data=await res.json();
-    const matches=(data.matches||[]).filter(m=>m.stage&&m.stage.includes('ROUND')||m.stage==='LAST_16'||m.stage==='QUARTER_FINALS'||m.stage==='SEMI_FINALS'||m.stage==='FINAL');
-    if(!matches.length){el.innerHTML=renderNoResults();return;}
-    let h='<div style="background:var(--bg);border-radius:var(--rl);box-shadow:var(--sc);overflow:hidden;">';
-    h+='<div style="padding:12px 16px;border-bottom:0.5px solid var(--bd);font-size:11px;font-weight:700;color:var(--tx2);letter-spacing:.06em;text-transform:uppercase;">Real Results · WC 2026</div>';
-    matches.forEach(m=>{
-      const home=m.homeTeam.shortName||m.homeTeam.name,away=m.awayTeam.shortName||m.awayTeam.name;
-      const hs=m.score.fullTime.home,as2=m.score.fullTime.away;
-      const played=m.status==='FINISHED';
-      h+=`<div style="display:flex;align-items:center;padding:10px 16px;border-bottom:0.5px solid var(--bd);gap:10px;font-size:12px;">
-        <div style="flex:1;text-align:right;font-weight:${played&&hs>as2?700:400}">${home}</div>
-        <div style="min-width:50px;text-align:center;font-weight:700;color:var(--blua);font-size:13px;">${played?hs+' – '+as2:'vs'}</div>
-        <div style="flex:1;font-weight:${played&&as2>hs?700:400}">${away}</div>
-      </div>`;
-    });
-    h+='</div>';
-    const finished=matches.filter(m=>m.status==='FINISHED');
-    if(finished.length){
-      let correct=0;
-      finished.forEach(m=>{
-        const winner=m.score.fullTime.home>m.score.fullTime.away?m.homeTeam.name:m.awayTeam.name;
-        if(getAllPickedNames().has(winner))correct++;
-      });
-      h+=`<div style="background:var(--bg);border-radius:var(--rl);box-shadow:var(--sc);padding:16px;margin-top:12px;text-align:center;">
-        <div style="font-size:22px;font-weight:700;color:var(--tx)">${correct}/${finished.length}</div>
-        <div style="font-size:11px;color:var(--tx3);margin-top:2px">predictions correct so far</div>
-      </div>`;
-    }
-    el.innerHTML=h;
-  }catch(err){
-    el.innerHTML=renderNoResults('Could not load: '+err.message);
-  }
-}
-function renderNoResults(msg){
-  return '<div style="text-align:center;padding:2rem 1rem;background:var(--bg);border-radius:var(--rl);box-shadow:var(--sc);">'+
-    '<div style="font-size:13px;color:var(--tx2);">'+(msg||'No knockout results yet. Check back after Jun 28, 2026.')+'</div>'+
-    '<button class="abtn" onclick="fetchRealResults()" style="margin-top:12px;font-size:12px;">Try again</button></div>';
-}
-
-
 function loadHash(){
  try{
  const h=location.hash;if(!h.startsWith('#b='))return false;
@@ -2229,11 +2362,12 @@ window.addEventListener('scroll',()=>{
 // sync mobile undo button state
 
 const shared=loadHash();
-if(!shared)load();
+if(!shared)load();else{validatePicks();brkMode='picks';}
 populateCountries();
 restoreProfile();
-render();
+setBrkMode(brkMode);
 setBrkView(brkView);
+setChampView('actual');
 tick();setInterval(tick,1000);
 if(shared){
  setTimeout(()=>{
